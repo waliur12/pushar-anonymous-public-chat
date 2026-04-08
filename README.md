@@ -34,13 +34,15 @@ Users can join anonymously and exchange messages instantly in a shared room.
     cd pushar-anonymous-public-chat
 
 2. Install PHP dependencies:
+    ```bash
     composer install
 
 3. Install JS dependencies:
+    ```bash
     npm install
 
 4. Create a .env file and add your Pusher credentials:
-
+    ```env
     BROADCAST_DRIVER=pusher
 
     PUSHER_APP_ID="your_app_id"
@@ -52,12 +54,15 @@ Users can join anonymously and exchange messages instantly in a shared room.
     VITE_PUSHER_APP_CLUSTER=${PUSHER_APP_CLUSTER}
 
 5. Run migrations:
+    ```bash
     php artisan migrate
 
 6. Start the Laravel server:
+    ```bash
     php artisan serve
 
 7. Run Vite for frontend assets:
+    ```bash
     npm run dev
 
 
